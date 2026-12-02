@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "typescript": "6.0.3"
+  },
+  "name": "typescript-detective-lab",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "check": "tsc --project tsconfig.json",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
